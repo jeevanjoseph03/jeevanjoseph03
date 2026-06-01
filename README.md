@@ -35,6 +35,8 @@
 
 🏢 **Co-Founder @ LUNALABS** — Ranked **Top 100** in the Indian Startup League
 
+⚙️ **SWE Intern @ Experion Technologies** — Building robust, real-world software solutions
+
 🌙 Operating from the shadows, crafting intelligent systems that solve real-world problems
 
 🎯 **Mission**: Architect autonomous AI agents that think, learn, and evolve
