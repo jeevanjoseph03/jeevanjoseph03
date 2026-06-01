@@ -33,7 +33,7 @@
 
 💻 **Computer Science Engineer** wielding the power of **Multi-Agent AI** and **LLM Applications**
 
-🏢 **Co-Founder @ LUNALABS** — Ranked **Top 100** in the Indian Startup League
+🏢 **Co-Founded @ LUNALABS** — Ranked **Top 100** in the Indian Startup League
 
 ⚙️ **SWE Intern @ Experion Technologies** — Building robust, real-world software solutions
 
