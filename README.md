@@ -35,7 +35,7 @@
 
 🏢 **Co-Founded @ LUNALABS** — Ranked **Top 100** in the Indian Startup League
 
-⚙️ **SWE Intern @ Experion Technologies** — Building robust, real-world software solutions
+⚙️ **EX-SWE Intern @ Experion Technologies** — Building robust, real-world software solutions
 
 🌙 Operating from the shadows, crafting intelligent systems that solve real-world problems
 
